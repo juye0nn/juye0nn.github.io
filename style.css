@@ -33,3 +33,7 @@ dd{margin:0}
 .contact{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px;margin-top:28px}
 footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 @media(max-width:520px){.name{font-size:30px}p{font-size:17px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:10px}.plain li{flex-direction:column;gap:0}}
+.feature{border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin:0 0 18px}
+.feature-name{font-size:21px;margin:0 0 6px}
+.feature-name span{font-size:15px;color:var(--mute);margin-left:6px}
+.feature-note{font-size:16px;margin:0;color:var(--mute)}
